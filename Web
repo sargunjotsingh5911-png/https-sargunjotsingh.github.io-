@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sargunjot Singh</title>
+<style>
+body{
+font-family: Arial;
+margin:0;
+background:#f5f5f5;
+}
+
+header{
+background:#000;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+nav{
+background:#333;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+section{
+padding:40px;
+text-align:center;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:20px auto;
+width:60%;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+footer{
+background:#000;
+color:white;
+text-align:center;
+padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Sargunjot Singh</h1>
+<p>Welcome to my website</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+<section>
+<div class="card">
+<h2>About Me</h2>
+<p>I am Sargunjot Singh. I am learning business, technology and online earning.</p>
+</div>
+
+<div class="card">
+<h2>My Goal</h2>
+<p>To build online businesses and learn new skills.</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Sargunjot Singh</p>
+</footer>
+
+</body>
+</html>
